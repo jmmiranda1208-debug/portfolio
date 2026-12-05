@@ -947,3 +947,10 @@ h1.eyebrow{font-family:inherit;line-height:inherit;font-variation-settings:norma
 /* form button: same look on every browser (iOS was showing system blue) */
 .form .btn{-webkit-appearance:none;appearance:none;font:inherit;font-size:1rem;font-weight:700;background:var(--ink);border-color:var(--ink);color:var(--bg);-webkit-text-fill-color:var(--bg)}
 .form .btn:hover{background:var(--acc);border-color:var(--acc);color:var(--acc-ink);-webkit-text-fill-color:var(--acc-ink)}
+
+/* Site fix (Dec 5): one accent word (hero only), fewer labels, no stock icons */
+h2 b,.light h2 b,.morph .copy h2 b{font-family:inherit!important;font-style:normal!important;font-weight:inherit!important;color:inherit!important;letter-spacing:inherit!important;background:none!important;padding:0!important;margin:0!important}
+.marker{display:none!important}
+#refresh .marker{display:inline-flex!important}
+.step .num{display:block;font-family:var(--head);font-size:.95rem;font-weight:600;letter-spacing:.04em;color:#2a6b4f;padding-bottom:1rem;margin-bottom:1.4rem;border-bottom:1px solid rgba(10,33,31,.15)}
+.step .when{display:inline-block;font-size:.85rem;font-weight:600;letter-spacing:.02em;color:#2a6b4f;margin-bottom:1.6rem}
