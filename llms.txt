@@ -1,6 +1,14 @@
 # Julie Miranda, Presentation Designer
 
-> Julie Miranda is a freelance presentation designer based in Texas, working remotely on Central Time. She turns crowded, complex content into clear, well-designed presentations, and animates them herself.
+> Julie Miranda is a freelance presentation designer based in Texas, working remotely on Central Time for US companies. She turns crowded, complex content into clear presentations, and writes the outline, designs the slides and animates them herself. She works by the project or as a contract or fractional presentation designer.
+
+## Who she is a good fit for
+- Sports teams, venues, live events and agencies that need sponsorship and partnership proposal decks
+- Sales and marketing teams that need pitch decks and sales presentations
+- Leadership and communications teams that need executive updates, board decks and all-hands presentations
+- Training, L&D and HR teams that need onboarding and training decks
+- Companies that need a PowerPoint or Google Slides template their whole team can use
+- Agencies that need a white-label presentation designer for overflow work
 
 ## What she designs
 - Pitch decks and sales presentations
@@ -10,16 +18,32 @@
 - Training and onboarding decks
 - Master templates for PowerPoint, Keynote, Google Slides and Figma
 - Redesigns of existing decks
+- Native slide animation, plus MP4 versions of animated decks
+- Accessible decks (reading order, alt text, contrast; 508 and WCAG)
+
+## Experience
+- 10+ years in presentation and visual design
+- Spurs Sports & Entertainment (2016–2017): built the sponsorship proposal template and designed dozens of partnership proposals; co-designed the presentation for the team's multimillion-dollar jersey patch deal and a proposal for an MLS team bid
+- Society Holdings (2017–2018): sales and training decks for a portfolio of healthcare companies, each with its own brand
+- USAA (2018–2025): Presentation Designer to Senior Instructional Developer; training, onboarding, communication and executive decks used across the enterprise; PowerPoint templates adopted by multiple departments
+- ExxonMobil (2025–2026, contract): training for new field technicians with custom graphics, animation and video
+- Background in graphic design, instructional design and development, motion graphics and video production
 
 ## How she works
-- By the project, or as a contract or fractional presentation designer by the month
-- Editable files built on real masters, with linked charts
-- Background in graphic design, instructional design and development, motion graphics and video production
-- About ten years of presentation design experience
+1. Book a call: who the deck is for, when it is due and what the audience should do afterward
+2. Get a slide-by-slide plan and a fixed quote; key slides are approved before the full build
+3. Get the finished deck with motion, editable files built on real slide masters, and a PDF
+- A 10 to 15 slide deck usually takes three to five business days once content is final; a template system takes one to three weeks
+- Signs NDAs and can work under an agency's name; portfolio slides are recreations with names and data changed
+- Tools: PowerPoint, Keynote, Google Slides, Figma, Canva, After Effects, Premiere Pro, Illustrator, Photoshop
 
 ## Pages
 - [Home](https://julieannemiranda.com/): services, portfolio, process, FAQ and contact
 - [About](https://julieannemiranda.com/about.html): background and case studies
+
+## Profiles
+- LinkedIn: https://www.linkedin.com/in/julieannemiranda/
+- Contra: https://contra.com/mirandacreativeco
 
 ## Contact
 - Email: julie@mirandacreative.co
