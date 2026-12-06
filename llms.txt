@@ -49,6 +49,7 @@
 - [Sponsorship proposal design](https://julieannemiranda.com/sponsorship-proposal-design.html): decks for pro teams, venues, festivals and agencies
 - [PowerPoint template design](https://julieannemiranda.com/powerpoint-template-design.html): template systems built on real slide masters
 - [Executive and board presentation design](https://julieannemiranda.com/executive-presentation-design.html): leadership updates, board decks, QBRs and all-hands
+- [Training and onboarding presentation design](https://julieannemiranda.com/training-onboarding-presentation-design.html): training and onboarding decks, plus self-paced versions, from her years building training at USAA and ExxonMobil
 
 ## Guides by Julie Miranda
 - [Guides](https://julieannemiranda.com/learn.html): plain answers about presentation design
@@ -57,6 +58,7 @@
 - [Why company PowerPoint templates break, and how to build one that lasts](https://julieannemiranda.com/why-powerpoint-templates-break.html)
 - [How to build a board or executive deck around the decision](https://julieannemiranda.com/board-deck-around-the-decision.html)
 - [Freelance presentation designer or agency: which is right for you?](https://julieannemiranda.com/freelance-presentation-designer-vs-agency.html)
+- [How to make an accessible presentation](https://julieannemiranda.com/accessible-presentations-guide.html): checklist for slide titles, reading order, alt text, contrast, captions, accessible PDFs and testing
 
 ## Profiles
 - LinkedIn: https://www.linkedin.com/in/julieannemiranda/
