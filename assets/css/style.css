@@ -967,3 +967,10 @@ h2 b,.light h2 b,.morph .copy h2 b{font-family:inherit!important;font-style:norm
 @media (max-width:700px){.cd-replay{float:none;display:block;margin:.8rem 0 0}}
 .cd-controls .cd-link{margin-right:.6rem}
 @media (max-width:700px){.cd-controls .cd-link{flex-basis:100%;padding:.2rem 0 .4rem;margin:0}}
+
+/* Pause motion switch: stops every looping animation on the page (WCAG 2.2.2). Strips freeze in place; other loops finish their current pass and stop. */
+.motion-paused :not(.wall-track,.proof .track,.marq-track,.chiptrack),.motion-paused ::before,.motion-paused ::after{animation-iteration-count:1!important}
+.motion-toggle{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.motion-toggle:hover{color:var(--ink)}
+/* Visible edges on form fields and round buttons: at least 3:1 against the dark page (WCAG 1.4.11) */
+.form input,.form select,.form textarea,.cd-prev,.cd-next,.q-prev,.q-next,.wall-toggle{border-color:#6f8f8a}
