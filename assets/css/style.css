@@ -433,7 +433,7 @@ footer .brand{font-size:2.4rem}
 .footer-big{font-family:"Cookie",cursive;font-weight:400;letter-spacing:0;font-size:clamp(4rem,14vw,12rem);line-height:1.05}
 
 /* chips that scroll along the bottom of the hero */
-.hero{padding-bottom:180px}
+.hero{padding-bottom:70px}
 .chipstrip{position:absolute;left:0;right:0;bottom:78px;z-index:2;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
 .chiptrack{display:flex;gap:12px;width:max-content;animation:scroll 70s linear infinite}
 .chiptrack:hover{animation-play-state:paused}
