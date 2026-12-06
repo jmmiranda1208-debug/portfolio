@@ -966,3 +966,4 @@ h2 b,.light h2 b,.morph .copy h2 b{font-family:inherit!important;font-style:norm
 .form-after .fa-copy{background:none;border:0;padding:0;font:inherit;cursor:pointer}
 @media (max-width:700px){.cd-replay{float:none;display:block;margin:.8rem 0 0}}
 .cd-controls .cd-link{margin-right:.6rem}
+@media (max-width:700px){.cd-controls .cd-link{flex-basis:100%;padding:.2rem 0 .4rem;margin:0}}
