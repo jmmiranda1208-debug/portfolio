@@ -40,7 +40,7 @@
 ## Prices (starting points; every project gets a fixed quote first)
 - Single presentation (pitch, sales, sponsorship or executive deck, usually 10 to 15 slides): from $3,500
 - Redesign of an existing deck: from $2,000
-- Template system (masters, layouts, slide library, team walkthrough): from $6,500
+- Template system (masters, layouts, slide library, team walkthrough) for one app, such as PowerPoint, Google Slides or Keynote: from $6,500; a matching version in a second app is quoted separately
 - Fractional presentation designer: from $4,500 a month
 
 ## Pages
@@ -49,6 +49,14 @@
 - [Sponsorship proposal design](https://julieannemiranda.com/sponsorship-proposal-design.html): decks for pro teams, venues, festivals and agencies
 - [PowerPoint template design](https://julieannemiranda.com/powerpoint-template-design.html): template systems built on real slide masters
 - [Executive and board presentation design](https://julieannemiranda.com/executive-presentation-design.html): leadership updates, board decks, QBRs and all-hands
+
+## Learning center (guides by Julie Miranda)
+- [Learning center](https://julieannemiranda.com/learn.html): plain answers about presentation design
+- [How much does a sponsorship deck cost?](https://julieannemiranda.com/sponsorship-deck-cost.html)
+- [How to structure a sponsorship proposal that closes](https://julieannemiranda.com/sponsorship-proposal-structure.html)
+- [Why company PowerPoint templates break, and how to build one that lasts](https://julieannemiranda.com/why-powerpoint-templates-break.html)
+- [How to build a board or executive deck around the decision](https://julieannemiranda.com/board-deck-around-the-decision.html)
+- [Freelance presentation designer or agency: which is right for you?](https://julieannemiranda.com/freelance-presentation-designer-vs-agency.html)
 
 ## Profiles
 - LinkedIn: https://www.linkedin.com/in/julieannemiranda/
