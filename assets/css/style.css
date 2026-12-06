@@ -974,3 +974,53 @@ h2 b,.light h2 b,.morph .copy h2 b{font-family:inherit!important;font-style:norm
 .motion-toggle:hover{color:var(--ink)}
 /* Visible edges on form fields and round buttons: at least 3:1 against the dark page (WCAG 1.4.11) */
 .form input,.form select,.form textarea,.cd-prev,.cd-next,.q-prev,.q-next,.wall-toggle{border-color:#6f8f8a}
+/* Learning center: guide cards and article layout */
+.learn-grid{list-style:none;margin:2rem 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:20px}
+.learn-card a{display:flex;flex-direction:column;gap:.7rem;height:100%;box-sizing:border-box;padding:clamp(22px,2.4vw,30px);background:#fff;border:1px solid var(--line);border-radius:20px;text-decoration:none;color:var(--ink);transition:transform .5s var(--ease),border-color .3s,background .3s}
+.learn-card a:hover{transform:translateY(-4px);border-color:var(--hi);background:var(--bg-2)}
+.learn-card a:focus-visible{outline:3px solid var(--hi);outline-offset:3px}
+.learn-topic{font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--hi)}
+.learn-t{font-family:var(--serif);font-size:clamp(1.3rem,1.8vw,1.6rem);line-height:1.15;letter-spacing:-.015em}
+.learn-d{font-size:1rem;line-height:1.5;color:var(--muted)}
+.learn-go{margin-top:auto;padding-top:.6rem;font-weight:600;font-size:.95rem}
+.post-wrap{max-width:760px}
+.crumbs{font-size:.92rem;color:var(--muted);margin-bottom:1.4rem}
+.crumbs a{color:var(--hi);font-weight:600}
+.post-h{font-size:clamp(2rem,4.6vw,3.3rem);line-height:1.06;margin:0 0 1rem}
+.post-meta{font-size:.95rem;color:var(--muted);margin:0 0 2rem}
+.post-meta a{color:inherit}
+.post-short{background:#fff;border:1px solid var(--line);border-left:5px solid var(--hi);border-radius:14px;padding:1.3rem 1.5rem;margin:0 0 2.6rem}
+.post-short p{margin:0}
+.post-short .post-short-h{font-weight:700;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;color:var(--hi);margin-bottom:.4rem}
+.post h2{font-size:clamp(1.45rem,2.4vw,1.9rem);line-height:1.15;margin:2.6rem 0 .9rem}
+.post p,.post li{color:var(--ink)}
+.post ul,.post ol{padding-left:1.3rem}
+.post li{margin:.45rem 0}
+.post li::marker{color:var(--hi);font-weight:700}
+.post-note{background:var(--bg-2);border-radius:12px;padding:1rem 1.3rem;font-size:1rem}
+.post-cta{margin:3.4rem 0 0;padding:clamp(24px,3vw,36px);border-radius:20px;background:#0a211f;color:#f2f5ea}
+.post-cta p{color:#f2f5ea}
+.post-cta .post-cta-h{font-family:var(--serif);font-size:clamp(1.4rem,2.4vw,1.8rem);margin:0 0 .5rem}
+.post-cta .svc-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:1.4rem}
+.post-cta .btn-acc{background:#d8ff85;border-color:#d8ff85;color:#0a211f}
+.post-cta .btn-ghost,.light .post-cta .btn:not(.btn-acc){border-color:#f2f5ea;color:#f2f5ea}
+.post-cta .btn-ghost:hover,.light .post-cta .btn:not(.btn-acc):hover{background:#f2f5ea;color:#0a211f}
+.post-more{margin-top:3rem;border-top:1px solid var(--line);padding-top:1.6rem}
+.post-more h2{margin-top:0;font-size:1.3rem}
+.post-more ul{list-style:none;padding:0}
+.post-more a{color:var(--hi);font-weight:600}
+@media (min-width:901px) and (max-width:1180px){.nav ul{gap:1.3rem}}
+.post-top{padding-bottom:clamp(44px,5vw,70px)}
+.post-top .crumbs a{color:var(--acc)}
+.post-top .post-meta{margin:0}
+.post-top .post-h{margin-bottom:1.2rem}
+.post-table{overflow-x:auto;margin:1.4rem 0 1.6rem;border:1px solid var(--line);border-radius:14px;background:#fff}
+.post-table:focus-visible{outline:3px solid var(--hi);outline-offset:3px}
+.post-table table{width:100%;border-collapse:collapse;font-size:.95rem;line-height:1.45;min-width:520px}
+.post-table th,.post-table td{text-align:left;vertical-align:top;padding:.8rem 1rem;border-bottom:1px solid var(--line)}
+.post-table thead th{background:var(--bg-2);font-weight:700}
+.post-table tbody th{font-weight:600}
+.post-table tr:last-child th,.post-table tr:last-child td{border-bottom:0}
+.post-plan{margin:.4rem 0 0;padding-left:1.3rem}
+.post-plan li{color:#f2f5ea;margin:.5rem 0}
+.post-plan li::marker{color:#d8ff85}
