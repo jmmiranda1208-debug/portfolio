@@ -1032,3 +1032,18 @@ h2 b,.light h2 b,.morph .copy h2 b{font-family:inherit!important;font-style:norm
 .post-cta .post-cta-more a{display:inline-block;padding:.5rem 0;color:#d8ff85;font-weight:600;text-decoration:underline;text-underline-offset:4px}
 #work{scroll-margin-top:72px}
 .nav ul a[aria-current]{color:var(--ink);font-weight:600}
+/* outline buttons in light sections: readable hover/focus, and no stuck hover on touch screens */
+.light .btn:not(.btn-acc):hover,.light .btn:not(.btn-acc):focus-visible{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.light .plan.feat .btn:hover,.light .plan.feat .btn:focus-visible{background:#0a211f;border-color:#0a211f;color:#d8ff85}
+@media (hover:none){
+  .btn:hover{transform:none}
+  .btn-acc:hover{background:var(--acc);border-color:var(--acc)}
+  .btn-ghost:hover,.light .btn:not(.btn-acc):hover{background:transparent;color:var(--ink);border-color:var(--ink)}
+  .light .plan.feat .btn:hover{background:#d8ff85;border-color:#d8ff85;color:#0a211f}
+  .post-cta .btn-ghost:hover,.light .post-cta .btn:not(.btn-acc):hover{background:transparent;color:#f2f5ea;border-color:#f2f5ea}
+  .post-cta .btn-acc:hover{background:#d8ff85;border-color:#d8ff85}
+}
+/* phones and tablets: solid header pinned to the top, no see-through blur */
+@media (max-width:900px){
+  .nav,.nav.scrolled{top:0;background:#0a211f;border-bottom-color:var(--line);backdrop-filter:none;-webkit-backdrop-filter:none;transition:none}
+}
