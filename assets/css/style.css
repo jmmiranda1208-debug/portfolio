@@ -964,7 +964,7 @@ h2 b,.light h2 b,.morph .copy h2 b{font-family:inherit!important;font-style:norm
 .form-after{margin-top:.8rem;font-size:.9rem;line-height:1.55;opacity:.85}
 .form-after a,.form-after .fa-copy{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .form-after .fa-copy{background:none;border:0;padding:0;font:inherit;cursor:pointer}
-@media (max-width:700px){.cd-replay{float:none;display:block;margin:.8rem 0 0}}
+@media (max-width:700px){.cd-replay{float:none;display:inline-flex;align-items:center;min-height:44px;margin:.4rem 0 0}}
 .cd-controls .cd-link{margin-right:.6rem}
 @media (max-width:700px){.cd-controls .cd-link{flex-basis:100%;padding:.2rem 0 .4rem;margin:0}}
 
@@ -1024,3 +1024,11 @@ h2 b,.light h2 b,.morph .copy h2 b{font-family:inherit!important;font-style:norm
 .post-plan{margin:.4rem 0 0;padding-left:1.3rem}
 .post-plan li{color:#f2f5ea;margin:.5rem 0}
 .post-plan li::marker{color:#d8ff85}
+/* learning center wayfinding */
+.svc-hero .crumbs a{color:var(--acc)}
+.learn-work{margin-top:1.2rem;font-weight:600}
+.learn-work a{color:var(--acc);text-decoration:underline;text-underline-offset:4px}
+.post-cta .post-cta-more{margin:1.1rem 0 0;font-size:.95rem}
+.post-cta .post-cta-more a{display:inline-block;padding:.5rem 0;color:#d8ff85;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+#work{scroll-margin-top:72px}
+.nav ul a[aria-current]{color:var(--ink);font-weight:600}
