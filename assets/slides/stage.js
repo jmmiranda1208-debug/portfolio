@@ -32,6 +32,7 @@
   addEventListener("message", e => {
     if (e.origin !== location.origin || !e.data || !e.data.motion) return;
     clearTimeout(timer);
+    if (e.data.motion === "replay") { play(); return; }
     if (e.data.motion === "play" && loop && on) timer = setTimeout(play, loop * 1000);
   });
   new IntersectionObserver(es => es.forEach(e => {
