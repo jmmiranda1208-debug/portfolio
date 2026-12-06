@@ -79,11 +79,19 @@ window.addEventListener("resize", reveal);
 requestAnimationFrame(reveal); window.addEventListener("load", reveal);
 
 // hero slide wall: pause button (also pauses when reduced motion is on)
-const hero = document.querySelector(".hero"), wallBtn = document.querySelector(".wall-toggle");
-if (hero && wallBtn) {
-  const setP = p => { hero.classList.toggle("paused", p); document.documentElement.classList.toggle("motion-paused", p); wallBtn.setAttribute("aria-pressed", p); wallBtn.textContent = p ? "Play motion" : "Pause motion"; };
-  setP(reduce);
-  wallBtn.addEventListener("click", () => setP(!hero.classList.contains("paused")));
+// one switch for all looping motion on the page (hero wall, logo strips, service cards, sample slides); remembered across visits
+const hero = document.querySelector(".hero"), motionBtns = [...document.querySelectorAll(".wall-toggle,.motion-toggle")];
+if (motionBtns.length) {
+  const setP = (p, save) => {
+    if (hero) hero.classList.toggle("paused", p);
+    document.documentElement.classList.toggle("motion-paused", p);
+    motionBtns.forEach(b => { b.setAttribute("aria-pressed", p); b.textContent = p ? "Play motion" : "Pause motion"; });
+    document.querySelectorAll("iframe").forEach(f => { try { f.contentWindow.postMessage({ motion: p ? "pause" : "play" }, location.origin); } catch (e) {} });
+    if (save) try { localStorage.setItem("motionPaused", p ? "1" : "0"); } catch (e) {}
+  };
+  let saved = null; try { saved = localStorage.getItem("motionPaused"); } catch (e) {}
+  setP(saved === null ? reduce : saved === "1");
+  motionBtns.forEach(b => b.addEventListener("click", () => setP(!document.documentElement.classList.contains("motion-paused"), true)));
 }
 
 // scroll-driven motion demo: one slide goes from rough draft -> story -> design -> motion
