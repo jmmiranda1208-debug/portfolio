@@ -23,10 +23,17 @@
   });
   let on = false, timer = 0;
   const loop = +(q.get("loop") || 0);
+  // the parent page's "Pause motion" switch stops the replay loop
+  const paused = () => { try { return parent !== window && parent.document.documentElement.classList.contains("motion-paused"); } catch (e) { return false; } };
   const play = () => {
     b.classList.remove("play"); b.classList.add("pre"); void b.offsetWidth; b.classList.remove("pre"); b.classList.add("play"); count();
-    clearTimeout(timer); if (loop && on) timer = setTimeout(play, loop * 1000);
+    clearTimeout(timer); if (loop && on && !paused()) timer = setTimeout(play, loop * 1000);
   };
+  addEventListener("message", e => {
+    if (e.origin !== location.origin || !e.data || !e.data.motion) return;
+    clearTimeout(timer);
+    if (e.data.motion === "play" && loop && on) timer = setTimeout(play, loop * 1000);
+  });
   new IntersectionObserver(es => es.forEach(e => {
     if (e.intersectionRatio > 0.55 && !on) { on = true; play(); }
     else if (e.intersectionRatio === 0 && on) { on = false; clearTimeout(timer); b.classList.remove("play"); b.classList.add("pre"); }
