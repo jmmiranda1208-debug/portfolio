@@ -207,7 +207,12 @@ if (cdTrack) {
     const f = x.querySelector("iframe"); if (!f) return;
     const b = document.createElement("button");
     b.type = "button"; b.className = "cd-replay"; b.textContent = "↻ Replay animation";
-    b.addEventListener("click", () => { const src = f.dataset.src || f.src; f.classList.remove("on"); f.removeAttribute("data-src"); f.addEventListener("load", () => f.classList.add("on"), { once: true }); f.src = src.split("#")[0] + "#r" + Date.now(); });
+    b.addEventListener("click", () => {
+      // not loaded yet: load the animated version (it plays on load); loaded: tell it to replay in place
+      if (f.dataset.src) { f.addEventListener("load", () => f.classList.add("on"), { once: true }); f.src = f.dataset.src; f.removeAttribute("data-src"); return; }
+      f.classList.add("on");
+      try { f.contentWindow.postMessage({ motion: "replay" }, location.origin); } catch (e) {}
+    });
     x.querySelector(".cd-frame").after(b);
   });
   // swap each still for its animated version once it's near the screen
