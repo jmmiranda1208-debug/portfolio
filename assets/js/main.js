@@ -194,6 +194,14 @@ if (cdTrack) {
     cdTrack.scrollLeft = 0; sync();
   }));
   sync();
+  // replay button for each animated slide
+  if (!reduce) all.forEach(x => {
+    const f = x.querySelector("iframe"); if (!f) return;
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "cd-replay"; b.textContent = "↻ Replay animation";
+    b.addEventListener("click", () => { const src = f.dataset.src || f.src; f.classList.remove("on"); f.removeAttribute("data-src"); f.addEventListener("load", () => f.classList.add("on"), { once: true }); f.src = src.split("#")[0] + "#r" + Date.now(); });
+    x.querySelector(".cd-frame").after(b);
+  });
   // swap each still for its animated version once it's near the screen
   if (!reduce && "IntersectionObserver" in window) {
     const io = new IntersectionObserver(es => es.forEach(e => {
@@ -212,7 +220,15 @@ if (form) form.addEventListener("submit", e => {
   e.preventDefault();
   const d = Object.fromEntries(new FormData(form));
   const body = `Hi Julie,\n\nName: ${d.name}\nCompany: ${d.company || "-"}\nWhat I need: ${d.type}\nDeadline: ${d.deadline || "-"}\n\n${d.message}\n`;
-  window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent("Presentation project: " + (d.company || d.name))}&body=${encodeURIComponent(body)}`;
+  const subj = "Presentation project: " + (d.company || d.name);
+  const after = form.querySelector(".form-after");
+  if (after) {
+    after.querySelector(".fa-gmail").href = `https://mail.google.com/mail/?view=cm&fs=1&to=${CONTACT_EMAIL}&su=${encodeURIComponent(subj)}&body=${encodeURIComponent(body)}`;
+    const cp = after.querySelector(".fa-copy");
+    cp.onclick = () => navigator.clipboard.writeText(body).then(() => { cp.textContent = "copied"; });
+    after.hidden = false;
+  }
+  window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(body)}`;
 });
 
 const y = document.querySelector("[data-year]"); if (y) y.textContent = new Date().getFullYear();
