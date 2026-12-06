@@ -954,3 +954,14 @@ h2 b,.light h2 b,.morph .copy h2 b{font-family:inherit!important;font-style:norm
 #refresh .marker{display:inline-flex!important}
 .step .num{display:block;font-family:var(--head);font-size:.95rem;font-weight:600;letter-spacing:.04em;color:#2a6b4f;padding-bottom:1rem;margin-bottom:1.4rem;border-bottom:1px solid rgba(10,33,31,.15)}
 .step .when{display:inline-block;font-size:.85rem;font-weight:600;letter-spacing:.02em;color:#2a6b4f;margin-bottom:1.6rem}
+
+/* Gemini pass (Dec 5): deck-type filters, slide context, replay, form fallback */
+.cd-link{align-self:center;font-size:.9rem;font-weight:600;color:var(--ink);text-decoration:underline;text-underline-offset:4px;padding:.55rem .4rem}
+.cd-cap{display:grid;gap:.3rem;margin-top:1rem;max-width:64ch;font-size:1rem;line-height:1.5;color:rgba(255,255,255,.8)}
+.cd-cap b{color:var(--ink);font-weight:600}
+.cd-replay{float:right;margin:.9rem 0 0 1rem;font:inherit;font-size:.85rem;font-weight:600;padding:0;border:0;background:none;color:var(--ink);opacity:.7;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+.cd-replay:hover,.cd-replay:focus-visible{opacity:1}
+.form-after{margin-top:.8rem;font-size:.9rem;line-height:1.55;opacity:.85}
+.form-after a,.form-after .fa-copy{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.form-after .fa-copy{background:none;border:0;padding:0;font:inherit;cursor:pointer}
+@media (max-width:700px){.cd-replay{float:none;display:block;margin:.8rem 0 0}}
