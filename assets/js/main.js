@@ -30,6 +30,8 @@ if (menuBtn) {
     const open = menu.classList.toggle("open");
     menuBtn.setAttribute("aria-expanded", open);
     menuBtn.textContent = open ? "Close" : "Menu";
+    // the links come before the button in the page, so move keyboard focus into the open menu
+    if (open) { const first = menu.querySelector("a"); if (first) first.focus({ preventScroll: true }); }
   });
   menu.querySelectorAll("a").forEach(a => a.addEventListener("click", () => {
     menu.classList.remove("open"); menuBtn.setAttribute("aria-expanded", false); menuBtn.textContent = "Menu";
