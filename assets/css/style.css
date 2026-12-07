@@ -1046,4 +1046,8 @@ h2 b,.light h2 b,.morph .copy h2 b{font-family:inherit!important;font-style:norm
 /* phones and tablets: solid header pinned to the top, no see-through blur */
 @media (max-width:900px){
   .nav,.nav.scrolled{top:0;background:#0a211f;border-bottom-color:var(--line);backdrop-filter:none;-webkit-backdrop-filter:none;transition:none}
+  /* sticky instead of fixed: steadier in iPhone Safari while its toolbars resize; the negative margin keeps the page layout unchanged */
+  .nav{position:-webkit-sticky;position:sticky;margin-bottom:-77px}
 }
+/* very old Safari can't do overflow-x:clip, so sticky would break there: keep the fixed header */
+@supports not (overflow-x:clip){@media (max-width:900px){.nav{position:fixed;margin-bottom:0}}}
