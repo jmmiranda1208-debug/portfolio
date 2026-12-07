@@ -12,7 +12,7 @@
   --f:"Jost",Futura,"Futura PT","Century Gothic",system-ui,sans-serif;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html{scroll-behavior:smooth;scroll-padding-top:88px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img{max-width:100%;display:block}
 a{color:inherit}
@@ -116,7 +116,7 @@ section{position:relative}
 .marquee span{font-size:1.35rem;font-weight:500;white-space:nowrap;color:var(--ink)}
 .marquee span::after{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--hi);margin-left:3.5rem;vertical-align:middle}
 @keyframes scroll{to{transform:translateX(-50%)}}
-@media (max-width:700px){.proof .lab{display:none}}
+@media (max-width:700px){.proof .row{flex-direction:column;align-items:center;gap:.85rem}.proof .lab{display:block;text-align:center}.proof .marquee{width:100%;flex:none}}
 
 /* problem */
 .ghost{position:absolute;font-weight:700;line-height:.8;color:var(--ink);opacity:.045;pointer-events:none;user-select:none;letter-spacing:-.05em}
@@ -1030,7 +1030,7 @@ h2 b,.light h2 b,.morph .copy h2 b{font-family:inherit!important;font-style:norm
 .learn-work a{color:var(--acc);text-decoration:underline;text-underline-offset:4px}
 .post-cta .post-cta-more{margin:1.1rem 0 0;font-size:.95rem}
 .post-cta .post-cta-more a{display:inline-block;padding:.5rem 0;color:#d8ff85;font-weight:600;text-decoration:underline;text-underline-offset:4px}
-#work{scroll-margin-top:72px}
+#work{scroll-margin-top:0}
 .nav ul a[aria-current]{color:var(--ink);font-weight:600}
 /* outline buttons in light sections: readable hover/focus, and no stuck hover on touch screens */
 .light .btn:not(.btn-acc):hover,.light .btn:not(.btn-acc):focus-visible{background:var(--ink);border-color:var(--ink);color:var(--bg)}
