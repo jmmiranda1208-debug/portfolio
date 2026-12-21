@@ -1052,3 +1052,19 @@ h2 b,.light h2 b,.morph .copy h2 b{font-family:inherit!important;font-style:norm
   .nav{position:fixed}
   body::after{display:none}
 }
+
+/* phones and tablets: keep Book a call visible in the fixed header (sticky mobile CTA, Dec 20 2026) */
+@media (max-width:900px){
+  .nav .wrap{gap:.6rem}
+  .nav .brand{white-space:nowrap}
+  .nav .btn{display:inline-flex;align-items:center;margin-left:auto;padding:.5em .95em;font-size:.84rem;white-space:nowrap}
+  .menu-btn{padding:8px 0 8px 4px}
+}
+@media (max-width:374px){
+  .nav .wrap{gap:.45rem}
+  .nav .brand{font-size:1.38rem}
+  .nav .btn{padding:.45em .7em;font-size:.76rem}
+}
+@media (max-width:340px){
+  .nav .brand{font-size:1.25rem}
+}
