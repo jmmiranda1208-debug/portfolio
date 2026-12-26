@@ -18,8 +18,8 @@
 - Training and onboarding decks
 - Master templates for PowerPoint, Keynote, Google Slides and Figma
 - Redesigns of existing decks
-- Native slide animation, plus MP4 versions of animated decks
-- Accessible decks (reading order, alt text, contrast; 508 and WCAG)
+- Native slide animation built in PowerPoint (Morph transitions and custom animation), plus MP4 versions of animated decks
+- Accessible decks (reading order, alt text, contrast; built to Section 508 and WCAG guidelines)
 
 ## Experience
 - 10+ years in presentation and visual design
