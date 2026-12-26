@@ -19,7 +19,7 @@
 - Master templates for PowerPoint, Keynote, Google Slides and Figma
 - Redesigns of existing decks
 - Native slide animation built in PowerPoint (Morph transitions and custom animation), plus MP4 versions of animated decks
-- Accessible decks (reading order, alt text, contrast; built to Section 508 and WCAG guidelines)
+- Accessibility practices in decks (reading order, alt text, real slide titles, contrast), using Section 508 and WCAG as a guide; no compliance certification or guarantee
 
 ## Experience
 - 10+ years in presentation and visual design
