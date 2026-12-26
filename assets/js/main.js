@@ -266,3 +266,14 @@ const y = document.querySelector("[data-year]"); if (y) y.textContent = new Date
   window.addEventListener("resize", sync); window.addEventListener("load", sync);
   if ("ResizeObserver" in window) new ResizeObserver(sync).observe(t); sync();
 })();
+
+// Cookie-free visit counts (Cloudflare Web Analytics). Runs on the live site only.
+(function () {
+  const token = "613d264384b74525a3032e9a70876224";
+  if (!/^[0-9a-f]{32}$/.test(token) || !/^(www\.)?julieannemiranda\.com$/.test(location.hostname)) return;
+  const s = document.createElement("script");
+  s.type = "module";
+  s.src = "https://static.cloudflareinsights.com/beacon.min.js";
+  s.setAttribute("data-cf-beacon", JSON.stringify({ token }));
+  document.body.appendChild(s);
+})();
